@@ -1,0 +1,28 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Raw and processed datasets
+project/raw_data/
+project/processed_data/
+raw_data/
+processed_data/
+*.parquet
+*.npy
+*.tar.gz
+
+# Trained model checkpoints
+models/
+project/models/
+*.joblib
+*.pt
+
+# Secrets and system files
+.env
+.env.*
+.DS_Store
